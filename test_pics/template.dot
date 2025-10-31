@@ -1,0 +1,54 @@
+// ================================
+//  Graphviz Color Flow Template
+//  Горизонтальный граф с цветными узлами и стрелками
+// ================================
+digraph ColorFlow {
+
+    // --- Общие настройки ---
+    rankdir=LR;                     // Горизонтально (Left → Right)
+    bgcolor="#ffffff";              // Цвет фона (можно изменить)
+    fontname="Arial";               // Шрифт по умолчанию
+
+    // --- Настройки узлов ---
+    node [
+        shape=box,                  // Форма: box, ellipse, circle, diamond
+        style=filled,               // Включает заливку
+        fontname="Arial",
+        fontsize=12,
+        width=1.6, height=0.8,
+        fixedsize=true,
+        color="#333333",            // Цвет рамки
+        penwidth=1.5
+    ];
+
+    // --- Определения узлов ---
+    Start   [label="Start",    fillcolor="#A7E9AF"];    // светло-зелёный
+    Process [label="Process",  fillcolor="#A4C8E1"];    // голубой
+    Check   [label="Check",    fillcolor="#F7D488"];    // жёлтый
+    Error   [label="Error",    fillcolor="#F2A7A7"];    // красноватый
+    Done    [label="Done",     fillcolor="#FFD580"];    // оранжевый
+
+    // --- Связи и стрелки ---
+    Start   -> Process [color="#228B22", label="Run ✅", penwidth=2];
+    Process -> Check   [color="#4682B4", label="Verify", penwidth=2];
+    Check   -> Done    [color="#DAA520", label="OK", penwidth=2];
+    Check   -> Error   [color="#DC143C", label="Fail ❌", style=dashed];
+    Error   -> Start   [color="#808080", label="Retry", style=dotted];
+
+    // --- (опционально) Группы узлов на одном уровне ---
+    { rank = same; Start; Error; }
+    { rank = same; Process; Check; Done; }
+}
+
+
+    person [label=" <name> Name: John Doe\c Age: 30\c | <address> 123 Main St\c City: NY\c | <job> Engineer "];
+    target [label="Company"];
+
+    node1 [label=" left | middle | right "];
+    node2 [label=" top | bottom "];
+
+    first [shape=record,label="  x1\nall | { x21 | <f0> x22| x23} | x3" ];
+
+    node1:middle -> node2:top; // стрелка от middle первой к top второй
+    
+    person:<job> -> target [color=green, penwidth=2, label=" works at"];

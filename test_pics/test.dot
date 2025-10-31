@@ -1,0 +1,16 @@
+digraph Flow {
+  rankdir=LR;
+  bgcolor=white;
+  node [shape=box, style=filled, fontname="Times New Roman"];
+
+  Start [fillcolor="#90EE90", label="Start"];
+  Process [fillcolor="#ADD8E6", label="Process"];
+  Error [fillcolor="#F08080", label="Error"];
+  Done [fillcolor="#FFD700", label="Done"];
+
+  Start -> Process [color="#228B22", label="Run"];
+  Process -> Error [color="#DC143C", label="Fail", style=dashed];
+  Process -> Done [color="#FF8C00", label="Success", penwidth=2];
+  Error -> Start [color="gray", label="Retry", style=dotted];
+}
+

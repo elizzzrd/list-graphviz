@@ -1,0 +1,20 @@
+digraph elem
+{
+    rankdir=LR;
+    bgcolor="#ffffff";
+    fontname="Arial";
+    node [shape=record, style=filled, fontname="Arial", margin=0.10];
+
+    
+    node_1 [label=" <id> phys_index = 1 | <elem> elem = 14 | {<p> prev = 0 |<n> next = 1}"];
+    node_2 [label=" <id> phys_index = 2 | <elem> elem = 17 | {<p> prev = 1 |<n> next = 2}"];
+    head   [label=" HEAD", color="#9c7af3ff"];
+    tail   [label=" TAIL", color="#ed57aaff"];
+    free_head   [label=" FREE_HEAD", color="#f8dc0eff"];
+
+    node_1:elem -> node_2:elem [color="#70d2f5ff", penwidth=1];
+    node_2:p -> node_1:n [color="#228B22", penwidth=1];
+
+    tail -> node_2
+}
+

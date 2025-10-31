@@ -1,0 +1,8904 @@
+[10-31 21-33-56] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-33-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-33-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-33-57] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-33-57] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffced451480]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-34-26] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-34-26] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-34-26] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-34-26] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-34-26] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffdb443e400]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-34-51] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-34-51] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-34-52] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-34-52] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-34-52] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-34-52] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffc77f70580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-36-42] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-36-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-36-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-36-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-36-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-36-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-36-43] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-36-43] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-36-43] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-36-43] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-36-43] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-36-43] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-36-43] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-36-43] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-36-43] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-36-43] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffc510a05f0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-37-02] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-37-02] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-37-02] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-37-02] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-37-02] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffeb30b6ef0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-37-48] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-37-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-37-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-37-49] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-37-49] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffd7a0c9050]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-38-19] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-38-19] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-38-19] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-38-19] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-38-19] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffd91770700]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-39-04] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-39-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-39-04] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-39-05] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-39-05] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffc60ef8b90]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-43-31] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-43-31] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-43-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-43-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-43-32] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-43-32] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7fffb416af20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-43-57] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-43-57] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-43-57] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-43-57] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-43-57] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-43-57] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-43-57] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-43-57] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-43-58] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-43-58] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-43-58] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-43-58] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-43-58] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-43-58] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-43-58] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-43-58] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffcc9325800]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-44-48] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-44-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-44-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-44-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-44-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-44-48] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-44-48] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-44-49] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-44-49] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-44-49] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-44-49] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffe97f315d0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-45-46] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-45-46] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-45-46] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-45-46] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-45-46] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffcba5d2580]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-46-11] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-46-11] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-46-11] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-46-11] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-46-11] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffe2eb48da0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-46-41] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-46-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-46-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-46-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-46-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-46-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-46-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-46-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-46-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-46-42] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-46-42] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7fffb966fb50]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-49-42] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-49-42] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-49-42] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-49-42] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-49-43] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffe2aacc640]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-51-10] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-51-10] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-51-10] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-51-10] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-51-10] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7fff04501220]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-52-22] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-22] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-22] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-22] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-22] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffd064e6ce0]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-52-41] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-41] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-41] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-41] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-41] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffc04a1f710]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-52-56] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-56] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-52-56] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-56] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-52-56] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7fff5ceeaa20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-54-04] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-54-04] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-54-05] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-54-05] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-54-05] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-54-05] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7fff7611fd80]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+
+[10-31 21-54-31] (main.cpp:9)	log inited
+
+=================LIST DUMP(1)=================
+[10-31 21-54-31] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 0
+TAIL -> 0
+FREE_HEAD -> 1
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666  0  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 0  2  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(1)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-54-31] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 1
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 1  0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  0  3  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(2)=================
+[10-31 21-54-31] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(2)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-54-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 2
+FREE_HEAD -> 3
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20  0  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 2  0  1 -1 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  0  4  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(3)=================
+[10-31 21-54-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(3)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-54-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 3
+FREE_HEAD -> 4
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30  0  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 3  0  1  2 -1 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  0  5  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(4)=================
+[10-31 21-54-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(4)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-54-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 4
+FREE_HEAD -> 5
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40  0  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 4  0  1  2  3 -1 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  0  6  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(5)=================
+[10-31 21-54-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(5)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-54-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 5
+FREE_HEAD -> 6
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50  0  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 5  0  1  2  3  4 -1 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  0  7  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(6)=================
+[10-31 21-54-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(6)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-54-32] (source/list.cpp:89)
+list dump called from source/list.cpp:89
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 7
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60  0  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  3  4  5 -1 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  4  5  6  0  8  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(7)=================
+[10-31 21-54-32] (source/list.cpp:148)
+list dump called from source/list.cpp:148
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(7)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-54-32] (source/list.cpp:161)
+list dump called from source/list.cpp:161
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 8
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10 20 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0  1  2  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  2  3  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+=================LIST DUMP(8)=================
+[10-31 21-54-32] (source/list.cpp:206)
+list dump called from source/list.cpp:206
+Error status: [List is ok]
+
+List [0x7ffda0d99a20]
+Size = 12
+HEAD -> 1
+TAIL -> 6
+FREE_HEAD -> 2
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+data [0x504000000050]
+666 10  0 30 40 50 60 35  0  0  0  0 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+prev [0x504000000010]
+ 6  0 -1  1  7  4  5  3 -1 -1 -1 -1 
+
+phys_index
+ 0  1  2  3  4  5  6  7  8  9 10 11 
+next [0x504000000090]
+ 1  3  8  7  5  6  0  4  9 10 11  0 
+
+=================LIST DUMP(8)=================
+
+
+

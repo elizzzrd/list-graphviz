@@ -1,0 +1,8 @@
+digraph example {
+    node [shape=Mrecord, style=filled, fillcolor=lightblue];
+
+    person [label="{ <name> Name: John Doe\c Age: 30\c | <address> 123 Main St\c City: NY\c | <job> Engineer }"];
+    target [label="Company"];
+    
+    person:<job> -> target [color=green, penwidth=2, label=" works at"];
+}
